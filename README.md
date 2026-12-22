@@ -1,5 +1,5 @@
 # Homogeneous Autoencoders
-Reproduction code for *Homogeneous Autoencoders: Magnitude-Preserving Representation Learning* (ICLR 2027).
+Reproduction code for [*Homogeneous Autoencoders: Magnitude-Preserving Representation Learning*](https://arxiv.org/abs/2612.34479) (ICLR 2027).
 ```
 main.py           runs every experiment in order
 config.py         constants
